@@ -77,7 +77,8 @@
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)"
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "logoimg": ""
       },
       "version": "1.0.0",
       "icon": "smart_button",
